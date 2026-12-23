@@ -1,0 +1,17 @@
+
+pwd
+whoami
+ls
+ls -a
+ls -l
+mkdir cloud-learning
+cd cloud-learning
+mkdir linux
+mkdir aws
+mkdir docker
+cd linux
+touch day1.txt
+echo "I am learning Linux for Cloud and DevOps" > day1.txt
+cat day1.txt
+cp day1.txt backup.txt
+mv backup.txt linux-notes.txt
