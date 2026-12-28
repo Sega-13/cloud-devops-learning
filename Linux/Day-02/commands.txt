@@ -1,0 +1,18 @@
+# Create directory and files
+mkdir ass-2
+cd ass-2
+touch employee.txt
+touch deploy.sh
+
+# View permissions
+ls -l
+
+# Change permissions
+chmod 600 employee.txt
+chmod 755 deploy.sh
+
+# Verify permissions
+ls -l
+
+# Symbolic permission example
+chmod g-r employee.txt
