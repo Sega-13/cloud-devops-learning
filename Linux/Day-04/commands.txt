@@ -1,0 +1,14 @@
+uname -a
+hostname
+uptime
+free -h
+df -h
+du -sh
+who
+pwd
+mkdir server-monitoring
+cd server-monitoring
+touch app.log
+touch error.log
+touch access.log
+ls
