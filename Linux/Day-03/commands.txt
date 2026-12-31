@@ -1,0 +1,27 @@
+# Day 03 – Linux Process Management Commands
+
+# Display processes
+ps
+ps aux
+
+# Monitor processes
+top
+
+# Search for a process
+ps aux | grep sleep
+
+# Start a background process
+sleep 300 &
+
+# Display background jobs
+jobs
+jobs -l
+
+# Terminate a background job
+kill %1
+
+# Terminate a process using PID
+kill PID
+
+# Check processes (standard Ubuntu/Linux)
+ps -p PID
